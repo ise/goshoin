@@ -46,7 +46,7 @@
   },
   "overrides": {
     "zod": "^4.6.7",
-    "tar": "^7.5.22",
+    "tar": "^8.0.0",
     "deepmerge-ts": "^8.0.2",
     "postcss-selector-parser": "^6.1.5",
     "brace-expansion@1": "1.1.21",
