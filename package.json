@@ -2,7 +2,7 @@
   "name": "goshoin",
   "version": "0.1.0",
   "private": true,
-  "packageManager": "npm@11.21.1",
+  "packageManager": "npm@11.21.3",
   "engines": {
     "node": ">=22.23.4",
     "npm": ">=11.21.1"
